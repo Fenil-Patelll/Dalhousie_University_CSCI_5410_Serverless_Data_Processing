@@ -13,8 +13,8 @@ public class Main {
     public static void main(String[] args) {
 
         AWSCredentials cred = new BasicAWSCredentials(
-                "***REMOVED***",
-                "***REMOVED***"
+                System.getenv("AWS_ACCESS_KEY_ID"),
+                System.getenv("AWS_SECRET_ACCESS_KEY")
         );
 
         AmazonS3 s3cli = AmazonS3ClientBuilder

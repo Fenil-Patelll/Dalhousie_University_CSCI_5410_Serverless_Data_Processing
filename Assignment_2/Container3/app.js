@@ -3,7 +3,7 @@ const express = require('express');
 const bodyParser = require('body-parser');
 const cors = require('cors');
 const fs = require('firebase-admin');
-const serviceAccount = require('./sigma-rarity.json');
+const serviceAccount = require(process.env.GOOGLE_APPLICATION_CREDENTIALS || './service-account.json');
 const cookieParser = require('cookie-parser');
 
 // Initialize Firebase Admin SDK

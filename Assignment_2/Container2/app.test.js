@@ -2,7 +2,7 @@ const request = require('supertest');
 const app = require('./app');
 const bcrypt = require('bcrypt');
 const fs = require('firebase-admin');
-const serviceAccount = require('./sigma-rarity.json');
+const serviceAccount = require(process.env.GOOGLE_APPLICATION_CREDENTIALS || './service-account.json');
 
 const appName = `test-app-${Date.now()}`;
 
